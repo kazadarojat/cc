@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { Languages } from "lucide-react";
 
 export function TopBar({
   role,
@@ -38,6 +39,14 @@ export function TopBar({
         </div>
 
         <div className="flex flex-none items-center gap-3 text-[12px]">
+          <Link
+            href="/translate"
+            aria-label="Open Indonesian-English translator"
+            className="inline-flex items-center gap-1.5 text-muted hover:text-ink"
+          >
+            <Languages size={14} aria-hidden />
+            <span className="hidden sm:inline">Translate</span>
+          </Link>
           <ThemeToggle />
           <span className="hidden h-3.5 w-px bg-[var(--border-strong)] md:block" aria-hidden />
           <span className="hidden truncate text-muted md:inline">{name}</span>

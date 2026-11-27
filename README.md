@@ -92,6 +92,17 @@ src/app/clinician/…         clinician portal
 src/app/patient/…           patient portal
 ```
 
+## Indonesian ↔ English translator
+
+The bilingual text translator is available at `/translate` from the patient and clinician portals.
+
+- Translates Indonesian to English and English to Indonesian.
+- Offers automatic source-language estimation with a manual override.
+- Runs in the browser and is available in the GitHub Pages static showcase.
+- Uses the MyMemory translation API. Requests are split into segments below the API's 500-byte per-query limit; anonymous usage is subject to the provider's daily quota.
+- Text is sent to MyMemory for processing. Do not submit identifiable patient information or confidential health records.
+- Machine translations, especially clinical terminology, must be reviewed by a qualified person before use.
+
 ## Limitations (by design, for a prototype)
 
 - Auth is a role cookie, not real identity. Two "trust zones" are modelled, not secured.
